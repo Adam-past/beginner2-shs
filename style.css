@@ -1,0 +1,74 @@
+html, body {
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: turquoise;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 3vw;
+    margin-top: 20vh;
+    margin-right: 10vh;
+    margin-left: 10vh;
+    padding: 10px;
+    border-radius: 5px;
+    width: 40vw;
+    height: 40vh;
+    animation: munculPerlahan 1s ease-in forwards;
+    text-shadow: 1px 1px 2px rgb(53, 247, 218), 0 0 10px grey;
+}
+
+.wrapper1 {
+    background-color: rgb(108, 255, 117);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.timer {
+    font-size: 3.5vw;
+}
+
+.wrapper2 {
+    background-color: rgb(70, 63, 255);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+    width: 30vw;
+    height: 10vh;
+    gap: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+button {
+    cursor: pointer;
+    height: 10vh;
+    width: 10vw;
+    font-size: 2vw;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+
+@keyframes munculPerlahan {
+  0% {
+    opacity: 0;
+    transform: translateY(20px); /* Mulai dari posisi agak ke bawah */
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);    /* Berakhir di posisi aslinya */
+  }
+}
